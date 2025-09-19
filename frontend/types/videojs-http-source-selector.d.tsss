@@ -1,0 +1,5 @@
+declare module "video.js" {
+  export interface Player {
+    httpSourceSelector?: (options?: { default?: string }) => void;
+  }
+}

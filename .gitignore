@@ -1,0 +1,97 @@
+/*************  ✨ Windsurf Command ⭐  *************/
+# Ignore node_modules folder and log files
+node_modules
+logs
+*.log
+*.ts.log
+*.js.log
+
+# Ignore OS files
+.DS_Store
+._*
+
+# Ignore editor files and settings
+*.swp
+*.swo
+*.vs
+*.vim
+*.sublime-project
+*.sublime-workspace
+*.cache
+*.opendirectory
+*.db
+*.sqlite
+*.sqlite3
+*.sqlitedb
+*.userprefs
+*.sln
+*.suo
+*.nbattrs
+*.obj
+*.exp
+*.plist
+*.properties
+*.class
+*.psd
+*.pas
+*.db-shm
+*.db/shm
+
+# Ignore build directories
+build
+dist
+out
+frontend-react
+
+# Ignore node.js build files
+*.build
+*.build.js
+*.build.ts
+*.bundle.js
+*.bundle.ts
+*.compiled.js
+*.compiled.ts
+*.js.map
+*.js.map
+*.min.js
+*.min.ts
+*.prod.js
+*.prod.ts
+*.source-map
+*.source-map.js
+*.source-map.ts
+*.sourcemap.js
+*.sourcemap.ts
+
+# Ignore IDE files
+*.idea
+*.vscode
+*.vs
+*.vscode
+*.vscode-test
+*.vscode-remote
+*.vscode-gitlens
+*.vscode-extensions
+*.vscode-remote-explorer
+*.vscode-recent-workspaces
+*.vscode-recent-editors
+*.vscode-recent-searches
+*.vscode-recent-commands
+*.vscode-recent-projects
+*.vscode-recent-files
+*.vscode-recent-folders
+*.vscode-open-recent
+*.vscode-folder-exclude
+*.vscode-file-exclude
+*.vscode-file-include
+*.vscode-mappings
+/*******  13fa3e6f-2315-4a39-a526-0bb31ee6bd65  *******/
+
+
+
+# ignore the frontend file using react
+frontend-rect
+
+# ignore videos
+*.mp4
+videos
